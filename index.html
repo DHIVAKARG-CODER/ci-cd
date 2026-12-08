@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dummy Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Dummy page</h1>
+    <button id="theme" type="button">Switch theme</button>
+  </header>
+  <p class="lead">A small HTML, CSS and JavaScript sample you can reshape.</p>
+
+  <section>
+    <h2>Click counter</h2>
+    <div class="counter">
+      <button id="dec" type="button" aria-label="Decrease">−</button>
+      <div id="count" aria-live="polite">0</div>
+      <button id="inc" class="primary" type="button" aria-label="Increase">+</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>To-do list</h2>
+    <div class="add" role="group" aria-label="Add task" style="display:flex;gap:8px;margin-bottom:12px">
+      <input id="task" type="text" placeholder="Add a task" aria-label="Task name">
+      <button id="add" class="primary" type="button">Add task</button>
+    </div>
+    <ul id="list"></ul>
+    <p id="empty" class="empty">No tasks yet. Add one above.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+:root {
+  --bg: #eef3f1;
+  --surface: #ffffff;
+  --text: #1d2b27;
+  --muted: #5d6f69;
+  --accent: #0f766e;
+  --accent-text: #ffffff;
+  --line: #cfdad6;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101a18; --surface: #182522; --text: #e3eeea;
+    --muted: #93a8a1; --accent: #2dd4bf; --accent-text: #08201c; --line: #2a3b37;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101a18; --surface: #182522; --text: #e3eeea;
+  --muted: #93a8a1; --accent: #2dd4bf; --accent-text: #08201c; --line: #2a3b37;
+}
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  line-height: 1.5;
+}
+main { max-width: 560px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { font-size: 1.6rem; margin: 0; }
+h2 { font-size: 1.1rem; margin: 0 0 12px; }
+p.lead { color: var(--muted); margin: 6px 0 24px; }
+section {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 20px; margin-bottom: 20px;
+}
+button {
+  font: inherit; cursor: pointer; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  padding: 8px 14px;
+}
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.counter { display: flex; align-items: center; gap: 16px; }
+#count { font-size: 2.4rem; font-weight: 700; min-width: 3ch; text-align: center; }
+form.add { display: flex; gap: 8px; margin-bottom: 12px; }
+input[type="text"] {
+  flex: 1; min-width: 0; font: inherit; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text);
+}
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+li span { flex: 1; overflow-wrap: anywhere; }
+li.done span { text-decoration: line-through; color: var(--muted); }
+.empty { color: var(--muted); margin: 8px 0 0; }
