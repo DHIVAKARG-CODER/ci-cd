@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Verify Frontend Files
-        run: |
+        run: 
           echo "Checking frontend files..."
           test -f student-management-frontend/index.html
           test -f student-management-frontend/style.css
